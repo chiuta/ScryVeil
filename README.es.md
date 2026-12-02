@@ -87,7 +87,7 @@ fff-kit 1.1.4: objetivos táctiles y tamaño mínimo de texto.
 
 ## Licencia
 
-MIT para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
+Apache-2.0 para el código y la estructura de la aplicación — véase el archivo `LICENSE`. Las posibles bibliotecas de terceros incluidas en el archivo conservan sus propias licencias.
 
 ## Autor
 
@@ -95,6 +95,6 @@ Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf.
 
 ## Resumen
 
-ScryVeil es un verificador de seguridad de sitios web de un solo archivo, que se ejecuta en el navegador: registros DNS, datos de registro RDAP, transparencia de certificados, cabeceras HTTPS/de seguridad (cuando son legibles), información de IP/alojamiento y consultas opcionales a Google Safe Browsing, además de enlaces a escáneres externos. Las peticiones salen directamente de tu navegador hacia los DNS públicos (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, el dominio analizado y, opcionalmente, Safe Browsing; no se almacena nada. Licencia: MIT (véase LICENSE).
+ScryVeil es un verificador de seguridad de sitios web de un solo archivo, que se ejecuta en el navegador: registros DNS, datos de registro RDAP, transparencia de certificados, cabeceras HTTPS/de seguridad (cuando son legibles), información de IP/alojamiento y consultas opcionales a Google Safe Browsing, además de enlaces a escáneres externos. Las peticiones salen directamente de tu navegador hacia los DNS públicos (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, el dominio analizado y, opcionalmente, Safe Browsing; no se almacena nada. Licencia: Apache-2.0 (véase LICENSE).
 
 Auditoría: 2026-10-10 — código verificado (los hosts contactados coinciden con la sección anterior; los datos de las respuestas se escapan o se insertan mediante textContent), accesibilidad (axe) y funcionamiento comprobados; añadida una advertencia de uso.

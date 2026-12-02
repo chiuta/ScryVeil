@@ -87,13 +87,13 @@ fff-kit 1.1.4: Touch-Ziele und Mindestschriftgröße.
 
 ## Lizenz
 
-MIT für Code und Struktur der Anwendung — siehe Datei `LICENSE`. Eventuell in der Datei enthaltene Drittbibliotheken behalten ihre eigenen Lizenzen.
+Apache-2.0 für Code und Struktur der Anwendung — siehe Datei `LICENSE`. Eventuell in der Datei enthaltene Drittbibliotheken behalten ihre eigenen Lizenzen.
 
 ## Autor
 
 Alexio — Alexandru-Ionuț Chiuță, Kontakt: alexio@trom.tf.
 
 ## Zusammenfassung
-ScryVeil ist ein browserbasierter Website-Sicherheitscheck in einer einzigen Datei: DNS-Einträge, RDAP-Registrierungsdaten, Certificate Transparency, HTTPS-/Sicherheits-Header (sofern lesbar), IP-/Hosting-Informationen und optionale Google-Safe-Browsing-Abfragen, dazu Links zu externen Scannern. Die Anfragen gehen direkt von deinem Browser an öffentliche DNS-Dienste (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, die gescannte Domain und optional Safe Browsing; nichts wird gespeichert. Lizenz: MIT (siehe LICENSE).
+ScryVeil ist ein browserbasierter Website-Sicherheitscheck in einer einzigen Datei: DNS-Einträge, RDAP-Registrierungsdaten, Certificate Transparency, HTTPS-/Sicherheits-Header (sofern lesbar), IP-/Hosting-Informationen und optionale Google-Safe-Browsing-Abfragen, dazu Links zu externen Scannern. Die Anfragen gehen direkt von deinem Browser an öffentliche DNS-Dienste (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, die gescannte Domain und optional Safe Browsing; nichts wird gespeichert. Lizenz: Apache-2.0 (siehe LICENSE).
 
 Audit: 2026-10-10 — Code geprüft (die kontaktierten Hosts entsprechen dem obigen Abschnitt; Daten aus Antworten werden escaped oder über textContent eingefügt), Barrierefreiheit (axe) und Funktion kontrolliert; Nutzungshinweis hinzugefügt.

@@ -87,13 +87,13 @@ fff-kit 1.1.4: alvos de toque e tamanho mínimo do texto.
 
 ## Licença
 
-MIT para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
+Apache-2.0 para o código e a estrutura da aplicação — veja o ficheiro `LICENSE`. As eventuais bibliotecas de terceiros incluídas no ficheiro mantêm as suas próprias licenças.
 
 ## Autor
 
 Alexio — Alexandru-Ionuț Chiuță, contacto: alexio@trom.tf.
 
 ## Resumo
-O ScryVeil é um verificador de segurança de sites de ficheiro único, executado no navegador: registos DNS, dados de registo RDAP, transparência de certificados, cabeçalhos HTTPS/de segurança (quando legíveis), informações de IP/alojamento e consultas opcionais ao Google Safe Browsing, além de ligações para analisadores externos. Os pedidos saem diretamente do seu navegador para os DNS públicos (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, o domínio analisado e, opcionalmente, o Safe Browsing; nada é armazenado. Licença: MIT (veja LICENSE).
+O ScryVeil é um verificador de segurança de sites de ficheiro único, executado no navegador: registos DNS, dados de registo RDAP, transparência de certificados, cabeçalhos HTTPS/de segurança (quando legíveis), informações de IP/alojamento e consultas opcionais ao Google Safe Browsing, além de ligações para analisadores externos. Os pedidos saem diretamente do seu navegador para os DNS públicos (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, o domínio analisado e, opcionalmente, o Safe Browsing; nada é armazenado. Licença: Apache-2.0 (veja LICENSE).
 
 Auditoria: 2026-10-10 — código verificado (os anfitriões contactados correspondem à secção acima; os dados das respostas são escapados ou inseridos através de textContent), acessibilidade (axe) e funcionamento verificados; acrescentado um aviso de utilização.

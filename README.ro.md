@@ -99,7 +99,7 @@ fff-kit 1.1.4: ținte tactile și text minim.
 
 ## Licență
 
-MIT pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
+Apache-2.0 pentru codul și structura aplicației — vezi fișierul `LICENSE`. Eventualele biblioteci terțe incluse în fișier își păstrează licențele proprii.
 
 ## Autor
 
@@ -107,6 +107,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf.
 
 ## Rezumat
 
-ScryVeil este un verificator de securitate a site-urilor în browser, într-un singur fișier: înregistrări DNS, date de înregistrare RDAP, transparența certificatelor, anteturi HTTPS/de securitate (când pot fi citite), informații IP/găzduire și interogări opționale Google Safe Browsing, plus linkuri către scanere externe. Cererile pleacă direct din browser către DNS public (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, domeniul scanat și, opțional, Safe Browsing; nu se stochează nimic. Licență: MIT (vezi LICENSE).
+ScryVeil este un verificator de securitate a site-urilor în browser, într-un singur fișier: înregistrări DNS, date de înregistrare RDAP, transparența certificatelor, anteturi HTTPS/de securitate (când pot fi citite), informații IP/găzduire și interogări opționale Google Safe Browsing, plus linkuri către scanere externe. Cererile pleacă direct din browser către DNS public (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, domeniul scanat și, opțional, Safe Browsing; nu se stochează nimic. Licență: Apache-2.0 (vezi LICENSE).
 
 Audit: 2026-10-10 — verificat codul (gazdele contactate corespund secțiunii de mai sus; datele din răspunsuri sunt escapate sau inserate prin textContent), accesibilitatea (axe) și funcționarea; adăugat avertisment de utilizare.

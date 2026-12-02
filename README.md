@@ -103,7 +103,7 @@ fff-kit 1.1.4: touch targets and minimum text size.
 
 ## License
 
-MIT for the application's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
+Apache-2.0 for the application's code and structure — see the `LICENSE` file. Any third-party libraries included in the file keep their own licenses.
 
 ## Author
 
@@ -111,6 +111,6 @@ Alexio — Alexandru-Ionuț Chiuță, contact: alexio@trom.tf.
 
 ## English summary
 
-ScryVeil is a single-file browser-based site security checker: DNS records, RDAP registration data, certificate transparency, HTTPS/security headers (when readable), IP/hosting info and optional Google Safe Browsing lookups, plus links to external scanners. Requests go straight from your browser to public DNS (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, the scanned domain and optionally Safe Browsing; nothing is stored. License: MIT (see LICENSE).
+ScryVeil is a single-file browser-based site security checker: DNS records, RDAP registration data, certificate transparency, HTTPS/security headers (when readable), IP/hosting info and optional Google Safe Browsing lookups, plus links to external scanners. Requests go straight from your browser to public DNS (Google/Cloudflare), rdap.org, crt.sh, ipapi.co, the scanned domain and optionally Safe Browsing; nothing is stored. License: Apache-2.0 (see LICENSE).
 
 Audit: 2026-10-10 — code verified (the hosts contacted match the section above; data from responses is escaped or inserted via textContent), accessibility (axe) and functionality checked; a usage warning was added.
