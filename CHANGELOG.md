@@ -2,6 +2,10 @@
 
 Format SemVer (MAJOR.MINOR.PATCH).
 
+## Nepublicat
+
+- Nou: «Importă JSON» în Cronologie (pereche a exportului): îmbină o cronologie exportată cu cea locală, fără dubluri, cu aceleași plafoane ca la scanare; respinge fișierele străine/stricate (peste 5 MB, alt format, domenii sau date invalide); texte în toate cele 8 limbi. Test: `tests/timeline-import.test.mjs`
+
 ## 2.3.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
