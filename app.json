@@ -61,13 +61,13 @@
     "scryveil.lang",
     "scryveil.timeline"
   ],
-  "sizeBytes": 827780,
-  "sha256": "a82d583502df58ab8151353cfc9ea52800158eb2e5d3be83abe426dd2bddeb0a",
+  "sizeBytes": 830218,
+  "sha256": "9c10ea168d340a2b70af5bcd0a4c9d350b18ccb1123e640bc3c7209510cd064d",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "sha256×9",
+      "script-src": "sha256×10",
       "style-src": "'unsafe-inline'",
       "img-src": "'self' data:",
       "connect-src": "https:",
