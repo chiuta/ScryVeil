@@ -61,8 +61,8 @@
     "scryveil.lang",
     "scryveil.timeline"
   ],
-  "sizeBytes": 831533,
-  "sha256": "fc2442566a16dfa4b4b07aaa01d04484f83991e37ab34e9e390cad9a80e5a121",
+  "sizeBytes": 836534,
+  "sha256": "17f5de3e16cf5f972ae5de108c0b82ea4ae12151ae90017b6b2ac8fd80fd83a6",
   "csp": {
     "present": true,
     "directives": {
