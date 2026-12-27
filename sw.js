@@ -1,6 +1,6 @@
 /* fff-pwa v1 · generat de fff-kit/pwa/pwa.mjs · fără cereri externe, fără importScripts */
 'use strict';
-var SLUG = "scryveil", VERSION = "2.4.0";
+var SLUG = "scryveil", VERSION = "2.4.1";
 var PREFIX = 'fff-' + SLUG + '-', CACHE = PREFIX + VERSION + '.u03cc2b9c';   // versiunea nu conține '-', deci sufixul de după ultimul '-' e versiunea
 var SHELL = ['./manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
